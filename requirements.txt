@@ -1,0 +1,9 @@
+mcp[cli]
+kubernetes
+boto3
+PyYAML
+python-dotenv
+pydantic-settings
+structlog
+tenacity
+botocore

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "kube-sre-agent": {
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": [
+        "src\\mcp_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": ".\\src",
+        "AGENT_MODE": "readonly",
+        "KUBE_IN_CLUSTER": "false",
+        "ALLOWED_CONTEXTS": "*",
+        "ALLOWED_NAMESPACES": "default,kube-system",
+        "MAX_LOG_LINES": "200"
+      }
+    }
+  }
+}
